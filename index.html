@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cinematographer Portfolio</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+body{margin:0;font-family:Inter,sans-serif;background:#000;color:white}
+
+/* Typography */
+.editorial-heading-giant{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(3rem,8vw,7rem);
+  font-weight:700;
+  line-height:.9;
+}
+.editorial-heading-large{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2rem,4vw,4rem);
+  font-weight:700;
+  line-height:.9;
+}
+.editorial-heading{
+  font-family:'Playfair Display',serif;
+  font-weight:700;
+}
+
+/* Sections */
+.section-cream{background:#f5f1eb;color:#111}
+.section-dark{background:#000;color:white}
+
+/* Button */
+.btn-editorial{
+  padding:14px 28px;
+  border:1px solid white;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:14px;
+  transition:.3s;
+}
+.btn-editorial:hover{background:white;color:black}
+
+/* Accent Dot */
+.accent-dot-large{
+  width:12px;height:12px;background:#e11d48;border-radius:9999px;
+}
+
+/* Vertical */
+.text-vertical{
+  writing-mode:vertical-rl;
+  text-orientation:mixed;
+}
+
+/* Reveal Animations */
+.reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s ease;
+}
+.reveal.active{opacity:1;transform:translateY(0)}
+
+.slide-left{
+  opacity:0;
+  transform:translateX(-60px);
+  transition:1s ease;
+}
+.slide-left.active{opacity:1;transform:translateX(0)}
+
+.scale-in{
+  opacity:0;
+  transform:scale(.95);
+  transition:1s ease;
+}
+.scale-in.active{opacity:1;transform:scale(1)}
+
+.section-dark{background:#0d0d0d;}
+
+.editorial-heading-large{
+  font-size:clamp(3rem,6vw,5rem);
+  font-weight:700;
+  letter-spacing:-2px;
+  line-height:1;
+}
+
+.accent-dot-large{
+  width:14px;
+  height:14px;
+  background:#ff3b3b;
+  border-radius:999px;
+}
+
+/* Scroll Animation */
+.reveal{
+  opacity:0;
+  transform:translateY(30px);
+  transition:all 0.8s ease;
+}
+.reveal.active{
+  opacity:1;
+  transform:translateY(0);
+}
+/* ================= SERVICES ENHANCEMENTS ================= */
+
+/* Smooth hover background slide */
+.service-card-bg {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  transform: translateY(100%);
+  transition: transform 0.6s cubic-bezier(.77,0,.18,1);
+  z-index: 1;
+}
+
+.group:hover .service-card-bg {
+  transform: translateY(0);
+}
+</style>
+</head>
+
+<body class="overflow-x-hidden">
+
+<!-- ================= HERO ================= -->
+<section class="relative h-screen w-full overflow-hidden section-dark">
+
+<div id="heroBg" class="absolute inset-0 scale-110 transition-transform duration-[1500ms]">
+  <img src="Img1.jpeg" class="w-full h-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-transparent"></div>
+  <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/30"></div>
+</div>
+
+<div class="relative z-10 h-full flex flex-col justify-between px-6 md:px-12 lg:px-20 py-8">
+
+<nav class="flex justify-between items-center reveal">
+  <div class="flex items-center gap-2">
+    <span class="accent-dot-large"></span>
+    <span class="text-xl tracking-wider">Ayush Chaubey</span>
+  </div>
+  <div class="hidden md:flex gap-8 text-sm tracking-widest uppercase text-white/80">
+    <a href="#about">About</a>
+    <a href="work.html">Works</a>
+    <a href="#services">Services</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<div class="flex-1 flex items-center">
+  <div class="max-w-4xl">
+
+    <!-- Main Professional Tag -->
+    <p class="text-red-500 uppercase tracking-[0.3em] text-sm mb-3 reveal">
+      Creative Cinematographer
+    </p>
+
+    <!-- NEW Title Added -->
+    <p class="text-white/60 uppercase tracking-[0.25em] text-sm mb-6 reveal">
+      Story Crafter & Photographer
+    </p>
+
+    <h1 class="editorial-heading-giant reveal">VISUAL</h1>
+    <h1 class="editorial-heading-giant reveal">
+      <span class="text-red-500">STORY</span>TELLER
+    </h1>
+
+    <p class="mt-8 text-white/70 max-w-md text-lg leading-relaxed reveal">
+      Crafting cinematic experiences through lens and light.
+      Specializing in film, commercial videography, and editorial photography.
+    </p>
+
+    <div class="mt-10 reveal">
+      <a href="#about" class="btn-editorial">Explore More</a>
+    </div>
+
+  </div>
+</div>
+
+</div>
+</section>
+
+<section id="about" class="section-cream py-24 px-6 md:px-12 lg:px-20">
+
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+<div class="lg:col-span-4 slide-left">
+<div class="flex items-start gap-4">
+<span class="accent-dot-large mt-4"></span>
+<div>
+<h2 class="editorial-heading-large text-red-600">ABOUT</h2>
+<h2 class="editorial-heading-large -mt-2">ME</h2>
+</div>
+</div>
+</div>
+
+<div class="lg:col-span-4 scale-in">
+<div class="aspect-[3/4] relative">
+<img src="Img2.jpeg" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700">
+<div class="absolute -top-4 -right-4 w-full h-full border border-red-600 -z-10"></div>
+</div>
+</div>
+
+<div class="lg:col-span-4 reveal">
+<p class="text-sm uppercase tracking-[0.3em] text-red-600 mb-4">The Vision</p>
+<p class="text-lg leading-relaxed text-gray-700 mb-6">
+I am a visual storyteller with over a decade of experience in cinematography,
+videography, and photography.
+</p>
+
+<div class="grid grid-cols-3 gap-6 pt-8 border-t border-gray-300">
+<div>
+<span class="editorial-heading text-4xl text-red-600">6+</span>
+<p class="text-xs uppercase tracking-wider mt-1 text-gray-600">Years</p>
+</div>
+<div>
+<span class="editorial-heading text-4xl text-red-600">54+</span>
+<p class="text-xs uppercase tracking-wider mt-1 text-gray-600">Projects</p>
+</div>
+<div>
+<span class="editorial-heading text-4xl text-red-600">9</span>
+<p class="text-xs uppercase tracking-wider mt-1 text-gray-600">Awards</p>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="portfolio" class="section-dark py-24 px-6 md:px-12 lg:px-20">
+
+<div class="max-w-7xl mx-auto">
+
+<div class="flex flex-col lg:flex-row justify-between items-start lg:items-end mb-16 gap-6">
+
+<div class="flex items-start gap-4 slide-left">
+<span class="text-vertical text-6xl text-white/20 hidden md:block">01</span>
+<div>
+<h2 class="editorial-heading-large text-red-500">SELEC</h2>
+<h2 class="editorial-heading-large -mt-2">TED</h2>
+<h2 class="editorial-heading-large -mt-2">WORKS</h2>
+</div>
+</div>
+
+<div class="reveal text-right">
+<p class="text-white/60 max-w-md mb-6">
+A glimpse into recent cinematic works across film, commercial, and editorial projects.
+</p>
+<a href="work.html" class="inline-flex items-center gap-2 text-red-500 uppercase tracking-widest text-sm hover:gap-4 transition-all">
+View All Works →
+</a>
+</div>
+
+</div>
+
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+<!-- Project 1 -->
+<div class="group cursor-pointer reveal">
+<div class="relative overflow-hidden aspect-[3/4] mb-4">
+<img src="Img2.jpeg" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
+<span class="text-red-500 text-xs uppercase tracking-widest block mb-1">Cinematography</span>
+<h3 class="text-xl uppercase">Neon Nights</h3>
+</div>
+</div>
+</div>
+
+<!-- Project 2 -->
+<div class="group cursor-pointer reveal">
+<div class="relative overflow-hidden aspect-[3/4] mb-4">
+<img src="Img4.jpeg" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
+<span class="text-red-500 text-xs uppercase tracking-widest block mb-1">Documentary</span>
+<h3 class="text-xl uppercase">Dawn of Light</h3>
+</div>
+</div>
+</div>
+
+<!-- Project 3 -->
+<div class="group cursor-pointer reveal">
+<div class="relative overflow-hidden aspect-[3/4] mb-4">
+<img src="Img3.jpeg" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
+<span class="text-red-500 text-xs uppercase tracking-widest block mb-1">Fashion</span>
+<h3 class="text-xl uppercase">Crimson Dreams</h3>
+</div>
+</div>
+</div>
+
+</div>
+
+<div class="text-center mt-16 reveal">
+<a href="work.html" class="btn-editorial">Explore Full Portfolio</a>
+</div>
+
+</div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<!-- ================= SERVICES ================= -->
+<section id="services" class="section-cream py-24 md:py-32 lg:py-40 px-6 md:px-12 lg:px-20">
+
+<div class="max-w-7xl mx-auto">
+
+<!-- Header -->
+<div class="mb-20 reveal">
+  <div class="flex items-start gap-4 mb-8">
+    <span class="accent-dot-large mt-6"></span>
+    <div>
+      <h2 class="editorial-heading-large text-black">SER—</h2>
+      <h2 class="editorial-heading-large text-red-600 -mt-2">VICES</h2>
+    </div>
+  </div>
+
+  <p class="text-gray-600 max-w-xl ml-9">
+    Comprehensive creative services tailored to your vision.
+    Every project receives dedicated attention to craft memorable visual experiences.
+  </p>
+</div>
+
+
+<!-- Services Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-gray-300">
+
+<!-- Service 01 -->
+<div class="bg-white p-8 md:p-12 group cursor-pointer relative overflow-hidden reveal">
+
+  <div class="absolute inset-0 bg-black translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
+
+  <div class="relative z-10">
+
+    <span class="editorial-heading text-6xl md:text-8xl text-gray-200 group-hover:text-white/20 absolute top-0 right-0 transition duration-500">
+      01
+    </span>
+
+    <div class="mb-6 text-red-600">
+      🎬
+    </div>
+
+    <h3 class="editorial-heading text-2xl md:text-3xl uppercase mb-4 group-hover:text-white transition duration-500">
+      Film Direction
+    </h3>
+
+    <p class="text-gray-600 group-hover:text-white/70 transition duration-500 leading-relaxed">
+      From concept to final cut, bringing cinematic visions to life with artistic precision.
+    </p>
+
+    <div class="mt-8 flex items-center gap-2 text-red-600 group-hover:text-red-400 transition duration-500">
+      <span class="text-sm uppercase tracking-widest">Learn more</span>
+      <span class="transform group-hover:translate-x-2 transition duration-300">→</span>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Service 02 -->
+<div class="bg-white p-8 md:p-12 group cursor-pointer relative overflow-hidden reveal">
+
+  <div class="absolute inset-0 bg-black translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
+
+  <div class="relative z-10">
+
+    <span class="editorial-heading text-6xl md:text-8xl text-gray-200 group-hover:text-white/20 absolute top-0 right-0 transition duration-500">
+      02
+    </span>
+
+    <div class="mb-6 text-red-600">
+      🎥
+    </div>
+
+    <h3 class="editorial-heading text-2xl md:text-3xl uppercase mb-4 group-hover:text-white transition duration-500">
+      Commercial Videography
+    </h3>
+
+    <p class="text-gray-600 group-hover:text-white/70 transition duration-500 leading-relaxed">
+      Creating compelling visual content for brands that demand excellence.
+    </p>
+
+    <div class="mt-8 flex items-center gap-2 text-red-600 group-hover:text-red-400 transition duration-500">
+      <span class="text-sm uppercase tracking-widest">Learn more</span>
+      <span class="transform group-hover:translate-x-2 transition duration-300">→</span>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Service 03 -->
+<div class="bg-white p-8 md:p-12 group cursor-pointer relative overflow-hidden reveal">
+
+  <div class="absolute inset-0 bg-black translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
+
+  <div class="relative z-10">
+
+    <span class="editorial-heading text-6xl md:text-8xl text-gray-200 group-hover:text-white/20 absolute top-0 right-0 transition duration-500">
+      03
+    </span>
+
+    <div class="mb-6 text-red-600">
+      📷
+    </div>
+
+    <h3 class="editorial-heading text-2xl md:text-3xl uppercase mb-4 group-hover:text-white transition duration-500">
+      Editorial Photography
+    </h3>
+
+    <p class="text-gray-600 group-hover:text-white/70 transition duration-500 leading-relaxed">
+      Fashion-forward imagery for publications, campaigns, and portfolios.
+    </p>
+
+    <div class="mt-8 flex items-center gap-2 text-red-600 group-hover:text-red-400 transition duration-500">
+      <span class="text-sm uppercase tracking-widest">Learn more</span>
+      <span class="transform group-hover:translate-x-2 transition duration-300">→</span>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Service 04 -->
+<div class="bg-white p-8 md:p-12 group cursor-pointer relative overflow-hidden reveal">
+
+  <div class="absolute inset-0 bg-black translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
+
+  <div class="relative z-10">
+
+    <span class="editorial-heading text-6xl md:text-8xl text-gray-200 group-hover:text-white/20 absolute top-0 right-0 transition duration-500">
+      04
+    </span>
+
+    <div class="mb-6 text-red-600">
+      ✨
+    </div>
+
+    <h3 class="editorial-heading text-2xl md:text-3xl uppercase mb-4 group-hover:text-white transition duration-500">
+      Post-Production
+    </h3>
+
+    <p class="text-gray-600 group-hover:text-white/70 transition duration-500 leading-relaxed">
+      Color grading, editing, and visual effects that elevate every frame.
+    </p>
+
+    <div class="mt-8 flex items-center gap-2 text-red-600 group-hover:text-red-400 transition duration-500">
+      <span class="text-sm uppercase tracking-widest">Learn more</span>
+      <span class="transform group-hover:translate-x-2 transition duration-300">→</span>
+    </div>
+
+  </div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section class="section-dark py-28 md:py-36 lg:py-44 px-6 md:px-12 lg:px-20">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-24">
+
+      <!-- LEFT: EXPERIENCE -->
+      <div>
+
+        <!-- Section Heading -->
+        <div class="flex items-center gap-4 mb-16">
+          <span class="w-3 h-3 bg-red-500 rounded-full shadow-[0_0_20px_rgba(239,68,68,0.8)]"></span>
+          <h2 class="text-4xl md:text-5xl font-bold uppercase tracking-tight">
+            <span class="text-gray-400">Exper</span><span class="text-red-500">ience</span>
+          </h2>
+        </div>
+
+        <div class="space-y-16">
+
+          <!-- PRESIDENT ROLE -->
+          <div class="relative group">
+
+            <!-- Timeline line -->
+            <div class="absolute left-2 top-0 h-full w-[2px] bg-gradient-to-b from-red-500 via-red-400 to-transparent"></div>
+
+            <div class="relative ml-10 bg-white/5 backdrop-blur-md border border-white/10 
+                        p-10 rounded-2xl transition-all duration-500 
+                        hover:border-red-500/40 hover:bg-white/10 hover:-translate-y-2">
+
+              <!-- Timeline dot -->
+              <div class="absolute -left-[26px] top-10 w-4 h-4 bg-red-500 rounded-full shadow-lg"></div>
+
+              <span class="text-red-500 text-xs uppercase tracking-[0.3em]">
+                2024 — Present
+              </span>
+
+              <h3 class="text-2xl md:text-3xl font-semibold uppercase mt-3">
+                President – Videography Club
+              </h3>
+
+              <p class="text-gray-400 mt-2">
+                College Media & Creative Society
+              </p>
+
+              <div class="w-20 h-[2px] bg-red-500 my-6"></div>
+
+              <ul class="space-y-3 text-gray-300 text-sm md:text-base leading-relaxed">
+                <li class="flex gap-3">
+                  <span class="text-red-500">▹</span>
+                  Led and mentored a creative team of videographers and editors.
+                </li>
+                <li class="flex gap-3">
+                  <span class="text-red-500">▹</span>
+                  Directed large-scale college event coverage and official productions.
+                </li>
+                <li class="flex gap-3">
+                  <span class="text-red-500">▹</span>
+                  Conducted filmmaking & editing workshops for skill development.
+                </li>
+                <li class="flex gap-3">
+                  <span class="text-red-500">▹</span>
+                  Managed content strategy and promotional campaigns.
+                </li>
+                <li class="flex gap-3">
+                  <span class="text-red-500">▹</span>
+                  Coordinated with faculty & organizers to maintain brand consistency.
+                </li>
+              </ul>
+
+            </div>
+          </div>
+
+
+          <!-- FREELANCE ROLE -->
+          <div class="relative group">
+
+            <div class="absolute left-2 top-0 h-full w-[2px] bg-gradient-to-b from-red-500 via-red-400 to-transparent"></div>
+
+            <div class="relative ml-10 bg-white/5 backdrop-blur-md border border-white/10 
+                        p-10 rounded-2xl transition-all duration-500 
+                        hover:border-red-500/40 hover:bg-white/10 hover:-translate-y-2">
+
+              <div class="absolute -left-[26px] top-10 w-4 h-4 bg-red-500 rounded-full shadow-lg"></div>
+
+              <span class="text-red-500 text-xs uppercase tracking-[0.3em]">
+                2024 — Present
+              </span>
+
+              <h3 class="text-2xl md:text-3xl font-semibold uppercase mt-3">
+                Event Videographer & Content Creator
+              </h3>
+
+              <p class="text-gray-400 mt-2">
+                Freelance / Independent
+              </p>
+
+              <div class="w-20 h-[2px] bg-red-500 my-6"></div>
+
+              <ul class="space-y-3 text-gray-300 text-sm md:text-base leading-relaxed">
+                <li class="flex gap-3">
+                  <span class="text-red-500">▹</span>
+                  Covered musical nights, tech fests & cultural programs.
+                </li>
+                <li class="flex gap-3">
+                  <span class="text-red-500">▹</span>
+                  Produced cinematic highlight reels & social media promos.
+                </li>
+                <li class="flex gap-3">
+                  <span class="text-red-500">▹</span>
+                  Focused on storytelling, composition & visual impact.
+                </li>
+                <li class="flex gap-3">
+                  <span class="text-red-500">▹</span>
+                  Delivered high-quality content under tight deadlines.
+                </li>
+              </ul>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+      <!-- RIGHT: CLIENTS -->
+      <div>
+
+        <div class="mb-14">
+          <p class="text-red-500 uppercase tracking-[0.3em] text-sm mb-4">
+            Trusted By
+          </p>
+          <h3 class="text-3xl md:text-4xl font-semibold uppercase">
+            Brands & Studios
+          </h3>
+        </div>
+
+        <div class="grid grid-cols-2 gap-6">
+
+          <div class="py-8 border border-gray-700 text-center rounded-xl 
+                      hover:border-red-500 hover:bg-red-500/5 transition duration-300">
+            <span class="text-gray-400 hover:text-white uppercase tracking-wider">
+              Nikon
+            </span>
+          </div>
+
+          <div class="py-8 border border-gray-700 text-center rounded-xl 
+                      hover:border-red-500 hover:bg-red-500/5 transition duration-300">
+            <span class="text-gray-400 hover:text-white uppercase tracking-wider">
+              Sony
+            </span>
+          </div>
+
+          <div class="py-8 border border-gray-700 text-center rounded-xl 
+                      hover:border-red-500 hover:bg-red-500/5 transition duration-300">
+            <span class="text-gray-400 hover:text-white uppercase tracking-wider">
+              Canon
+            </span>
+          </div>
+
+          <div class="py-8 border border-gray-700 text-center rounded-xl 
+                      hover:border-red-500 hover:bg-red-500/5 transition duration-300">
+            <span class="text-gray-400 hover:text-white uppercase tracking-wider">
+              OppSkills
+            </span>
+          </div>
+
+          <div class="py-8 border border-gray-700 text-center rounded-xl 
+                      hover:border-red-500 hover:bg-red-500/5 transition duration-300">
+            <span class="text-gray-400 hover:text-white uppercase tracking-wider">
+              Brand9
+            </span>
+          </div>
+
+        </div>
+
+        <!-- Quote -->
+        <blockquote class="mt-16 p-10 border-l-4 border-red-500 bg-white/5 rounded-xl">
+          <p class="text-gray-300 italic text-lg leading-relaxed">
+            "Every frame should tell a story. Every shot should evoke emotion.
+            That’s the art of cinematography."
+          </p>
+          <cite class="mt-6 block text-red-500 text-sm uppercase tracking-widest not-italic">
+            — Ayush Chaubey
+          </cite>
+        </blockquote>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="border-t border-white/10 bg-black px-6 md:px-16 py-16">
+
+  <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12">
+
+    <!-- Brand -->
+    <div>
+      <div class="flex items-center gap-3 mb-6">
+        <div class="w-3 h-3 bg-red-600 rounded-full shadow-[0_0_12px_rgba(255,0,0,0.8)]"></div>
+        <span class="text-lg tracking-wide">Ayush Chaubey</span>
+      </div>
+      <p class="text-gray-400 text-sm leading-relaxed">
+        Event Videographer & Content Creator capturing cinematic stories through motion,
+        light and emotion. Crafting visuals that leave impact.
+      </p>
+    </div>
+
+    <!-- Navigation -->
+    <div>
+      <h4 class="uppercase tracking-widest text-sm mb-6 text-gray-500">
+        Navigation
+      </h4>
+      <div class="flex flex-col gap-4 uppercase tracking-widest text-sm">
+        <a href="index.html" class="hover:text-red-600 transition">Home</a>
+        <a href="work.html" class="hover:text-red-600 transition">Work</a>
+        <a href="index.html#about" class="hover:text-red-600 transition">About</a>
+        <a href="contact.html" class="hover:text-red-600 transition">Contact</a>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div>
+      <h4 class="uppercase tracking-widest text-sm mb-6 text-gray-500">
+        Contact
+      </h4>
+      <div class="space-y-4 text-sm text-gray-400">
+        <p>Email: ayushchaubey@email.com</p>
+        <p>Phone: +91 98649 06758</p>
+        <div class="flex gap-6 uppercase tracking-widest text-xs pt-4">
+          <a href="https://www.instagram.com/ayushchaubey111/" class="hover:text-red-600 transition">Instagram</a>
+          <a href="https://www.linkedin.com/in/ayush-chaubey-ba7180253/" class="hover:text-red-600 transition">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="mt-16 pt-8 border-t border-white/10 text-center text-gray-500 text-xs tracking-widest uppercase">
+    © 2026 Ayush Chaubey. All Rights Reserved.
+  </div>
+
+</footer>
+<!-- ================= END FOOTER ================= -->
+
+<script>
+
+  /* ================= SERVICES STAGGER ================= */
+
+const serviceCards = document.querySelectorAll("#services .reveal");
+
+serviceCards.forEach((card, index) => {
+  card.style.transitionDelay = `${index * 150}ms`;
+});
+
+window.addEventListener("load",()=>{
+  document.getElementById("heroBg").classList.remove("scale-110");
+});
+
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add("active");
+    }
+  });
+},{threshold:0.2});
+
+document.querySelectorAll(".reveal,.slide-left,.scale-in")
+.forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Ayush Chaubey</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+body{margin:0;font-family:Inter,sans-serif;background:#000;color:white}
+
+/* Typography */
+.editorial-heading-giant{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(3rem,8vw,6rem);
+  font-weight:700;
+  line-height:.9;
+}
+.heading-cinematic{
+  font-family:'Playfair Display',serif;
+  font-weight:700;
+  font-size:clamp(4rem, 12vw, 9rem);  /* MUCH bigger */
+  line-height:0.85;                  /* tighter = more dramatic */
+  letter-spacing:-2px;               /* luxury editorial feel */
+}
+.editorial-heading-large{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2.5rem,5vw,4rem);
+  font-weight:700;
+  line-height:.9;
+}
+.editorial-heading{
+  font-family:'Playfair Display',serif;
+  font-weight:900;
+}
+
+/* Sections */
+.section-dark{background:#0d0d0d;color:white}
+.section-cream{background:#f5f1eb;color:#111}
+
+/* Button */
+.btn-editorial{
+  padding:14px 28px;
+  border:1px solid white;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:14px;
+  transition:.3s;
+}
+.btn-editorial:hover{background:white;color:black}
+
+/* Accent Dot */
+.accent-dot-large{
+  width:14px;height:14px;background:#ff3b3b;border-radius:999px;
+}
+
+/* Reveal Animation */
+.reveal{
+  opacity:0;
+  transform:translateY(30px);
+  transition:.8s ease;
+}
+.reveal.active{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* Navbar blur on scroll */
+.nav-scrolled{
+  background:rgba(0,0,0,.85);
+  backdrop-filter:blur(10px);
+}
+</style>
+</head>
+
+<body class="overflow-x-hidden">
+
+<!-- ================= NAVBAR ================= -->
+<header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500">
+  <div class="px-6 md:px-12 lg:px-20 py-6 flex justify-between items-center">
+
+    <!-- Logo -->
+    <div class="flex items-center gap-3">
+      <span class="accent-dot-large"></span>
+      <span class="tracking-wider text-lg uppercase">Ayush Chaubey</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex gap-10 text-sm uppercase tracking-widest text-white/70">
+      <a href="index.html" class="hover:text-red-500 transition">Home</a>
+      <a href="work.html" class="hover:text-red-500 transition">Works</a>
+      <a href="index.html" class="hover:text-red-500 transition">Services</a>
+      <a href="contact.html" class="text-red-500">Contact</a>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button id="menuBtn" class="md:hidden text-white text-2xl">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-black text-center py-6 space-y-6 uppercase tracking-widest text-sm">
+    <a href="index.html" class="block hover:text-red-500">Home</a>
+    <a href="work.html" class="block hover:text-red-500">Works</a>
+    <a href="index.html#services" class="block hover:text-red-500">Services</a>
+    <a href="contact.html" class="block text-red-500">Contact</a>
+  </div>
+</header>
+
+
+<!-- ================= HERO ================= -->
+<!-- ================= HERO ================= -->
+<section class="relative h-screen flex items-center justify-center text-center px-8 md:px-16">
+
+  <!-- Soft Background Glow -->
+  <div class="glow-bg top-20 left-10"></div>
+  <div class="glow-bg bottom-20 right-10"></div>
+
+  <div class="relative z-10 max-w-4xl">
+
+    <p class="uppercase tracking-[0.4em] text-sm text-red-500 mb-8 reveal">
+      Let’s Create Something Powerful
+    </p>
+
+    <h1 class="heading-cinematic reveal">
+  GET IN
+</h1>
+
+<h1 class="heading-cinematic text-red-500 reveal">
+  TOUCH
+</h1>
+
+    <p class="mt-10 text-white/70 max-w-xl mx-auto text-lg leading-relaxed reveal">
+      Whether it's a film, campaign, or visual story —  
+      let's craft an experience that feels cinematic and unforgettable.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- ================= CONTACT SECTION ================= -->
+<section class="section-cream py-28 md:py-36 lg:py-44 px-6 md:px-12 lg:px-20">
+
+  <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-24 items-start">
+
+    <!-- LEFT INFO -->
+    <div>
+
+      <div class="flex items-start gap-4 mb-12 reveal">
+        <span class="accent-dot-large mt-6"></span>
+        <div>
+          <h2 class="editorial-heading-large text-black">CON</h2>
+          <h2 class="editorial-heading-large text-red-600 -mt-2">TACT</h2>
+        </div>
+      </div>
+
+      <p class="text-gray-600 max-w-md ml-9 leading-relaxed reveal">
+        Whether it's a film, commercial, or creative collaboration —
+        let’s turn your vision into a cinematic experience.
+      </p>
+
+      <div class="ml-9 mt-12 space-y-8 reveal">
+
+        <div>
+          <p class="text-red-600 uppercase tracking-[0.3em] text-xs mb-2">Email</p>
+          <p class="text-lg">hello@ayushchaubey.com</p>
+        </div>
+
+        <div>
+          <p class="text-red-600 uppercase tracking-[0.3em] text-xs mb-2">Location</p>
+          <p class="text-lg">New Delhi, India</p>
+        </div>
+
+        <div>
+          <p class="text-red-600 uppercase tracking-[0.3em] text-xs mb-2">Phone</p>
+          <p class="text-lg">+91 98765 43210</p>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT FORM -->
+    <div class="bg-black text-white p-10 md:p-14 rounded-2xl border border-white/10 reveal">
+
+      <h3 class="editorial-heading text-3xl uppercase mb-10">
+        Send a Message
+      </h3>
+
+      <form id="contactForm" class="space-y-8">
+
+        <div>
+          <label class="text-white/60 text-sm uppercase tracking-[0.3em] block mb-3">
+            Name
+          </label>
+          <input type="text"
+                 class="w-full bg-transparent border-b border-white/20 py-3 
+                        focus:outline-none focus:border-red-500 transition-colors"
+                 placeholder="Your Name">
+        </div>
+
+        <div>
+          <label class="text-white/60 text-sm uppercase tracking-[0.3em] block mb-3">
+            Email
+          </label>
+          <input type="email"
+                 class="w-full bg-transparent border-b border-white/20 py-3 
+                        focus:outline-none focus:border-red-500 transition-colors"
+                 placeholder="your@email.com">
+        </div>
+
+        <div>
+          <label class="text-white/60 text-sm uppercase tracking-[0.3em] block mb-3">
+            Message
+          </label>
+          <textarea rows="4"
+                    class="w-full bg-transparent border-b border-white/20 py-3 
+                           focus:outline-none focus:border-red-500 transition-colors resize-none"
+                    placeholder="Tell me about your project..."></textarea>
+        </div>
+
+        <div class="pt-6">
+          <button type="submit" class="btn-editorial w-full text-center">
+            Send Message
+          </button>
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<!-- ================= FOOTER ================= -->
+<footer class="border-t border-white/10 bg-black px-6 md:px-16 py-16">
+
+  <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12">
+
+    <!-- Brand -->
+    <div>
+      <div class="flex items-center gap-3 mb-6">
+        <div class="w-3 h-3 bg-red-600 rounded-full shadow-[0_0_12px_rgba(255,0,0,0.8)]"></div>
+        <span class="text-lg tracking-wide">Ayush Chaubey</span>
+      </div>
+      <p class="text-gray-400 text-sm leading-relaxed">
+        Event Videographer & Content Creator capturing cinematic stories through motion,
+        light and emotion. Crafting visuals that leave impact.
+      </p>
+    </div>
+
+    <!-- Navigation -->
+    <div>
+      <h4 class="uppercase tracking-widest text-sm mb-6 text-gray-500">
+        Navigation
+      </h4>
+      <div class="flex flex-col gap-4 uppercase tracking-widest text-sm">
+        <a href="index.html" class="hover:text-red-600 transition">Home</a>
+        <a href="work.html" class="hover:text-red-600 transition">Work</a>
+        <a href="index.html#about" class="hover:text-red-600 transition">About</a>
+        <a href="contact.html" class="hover:text-red-600 transition">Contact</a>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div>
+      <h4 class="uppercase tracking-widest text-sm mb-6 text-gray-500">
+        Contact
+      </h4>
+      <div class="space-y-4 text-sm text-gray-400">
+        <p>Email: ayushchaubey@email.com</p>
+        <p>Phone: +91 98649 06758</p>
+        <div class="flex gap-6 uppercase tracking-widest text-xs pt-4">
+          <a href="https://www.instagram.com/ayushchaubey111/" class="hover:text-red-600 transition">Instagram</a>
+          <a href="https://www.linkedin.com/in/ayush-chaubey-ba7180253/" class="hover:text-red-600 transition">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="mt-16 pt-8 border-t border-white/10 text-center text-gray-500 text-xs tracking-widest uppercase">
+    © 2026 Ayush Chaubey. All Rights Reserved.
+  </div>
+
+</footer>
+<!-- ================= END FOOTER ================= -->
+
+
+<script>
+// Navbar blur on scroll
+window.addEventListener("scroll",()=>{
+  const nav=document.getElementById("navbar");
+  if(window.scrollY>50){
+    nav.classList.add("nav-scrolled");
+  }else{
+    nav.classList.remove("nav-scrolled");
+  }
+});
+
+// Mobile menu toggle
+document.getElementById("menuBtn").addEventListener("click",()=>{
+  document.getElementById("mobileMenu").classList.toggle("hidden");
+});
+
+// Scroll reveal animation
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("active");
+}
+});
+},{threshold:0.2});
+
+document.querySelectorAll(".reveal")
+.forEach(el=>observer.observe(el));
+
+// Form submit
+document.getElementById("contactForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  alert("Message sent successfully!");
+  this.reset();
+});
+</script>
+
+</body>
+</html>
